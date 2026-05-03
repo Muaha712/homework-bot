@@ -150,3 +150,7 @@ static/
 posts/static/
 media/
 
+# Личные заметки
+.env
+.github/
+.log
